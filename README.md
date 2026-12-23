@@ -24,7 +24,7 @@ Since 1.0.4: new M-PESA messages are added automatically when you open the app a
 
 **Legacy repository APK:** `apks/pesa-stat.apk` uses a different signing key. Export needed reports before uninstalling it; uninstalling deletes local app data.
 
-This is an early-access release. This version has passed automated checks but has not been tested on a real device yet; 1.0.6 was tested on a phone. Read the release notes before installing.
+This is an early-access release. This version has passed automated checks and was tested on a phone. Read the release notes before installing.
 
 Each release includes the signed APK, `SHA256SUMS`, and `release.json`.
 

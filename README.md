@@ -4,13 +4,15 @@ Analyze M-Pesa SMS history and create statement-style summaries by person. Data 
 
 ## Download
 
-**Current version: 1.0.5 (build 6) · Early Access**
+**Current version: 1.0.6 (build 7) · Early Access**
 
-**[Download Pesa Stat for Android](https://github.com/philwamba/pesastat-download/releases/download/v1.0.5-build.6/pesastat-v1.0.5-build.6.apk)**
+**[Download Pesa Stat for Android](https://github.com/philwamba/pesastat-download/releases/download/v1.0.6-build.7/pesastat-v1.0.6-build.7.apk)**
 
 [Release notes and all versions](https://github.com/philwamba/pesastat-download/releases)
 
 Requires **Android 8.0 or later**. Download and open the APK, then allow installation from your browser when prompted.
+
+New in 1.0.6: SportPesa and PayPal appear under Institutions, with sent and received money in one statement.
 
 New in 1.0.5: full names and clearer Received and Sent totals in every list.
 
